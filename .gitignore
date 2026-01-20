@@ -1,0 +1,13 @@
+# Vivado generated files
+.Xil/
+alu_4bit.cache/
+alu_4bit.hw/
+alu_4bit.ip_user_files/
+alu_4bit.runs/
+alu_4bit.sim/
+
+# Logs
+*.jou
+*.log
+*.backup*
+*.wcfg
